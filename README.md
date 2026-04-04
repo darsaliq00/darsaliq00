@@ -7,9 +7,7 @@
 ```
 
 <p align="left">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&pause=1000&color=00FF00&width=600&lines=darsaliq@github:~%24+whoami" alt="Typing SVG" />
-  </a>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&pause=1000&color=00FF00&width=600&lines=darsaliq@github:~%24+whoami" alt="Typing SVG" />
 </p>
 
 ```yaml
@@ -41,8 +39,8 @@ darsaliq@github:~$ skills --list
 > 3D Printing : [███████░░░] 70%
 
 [Cloud Architectures]
-> AWS (EC2)   : [In Progress]
-> S3 & Lambda : [Learning Module Active]
+> AWS Cloud   : [██████████] Certified Practitioner
+> Full Cloud  : [Learning Module Active]
 ```
 
 ```sh
@@ -106,7 +104,7 @@ darsaliq@github:~$ status --current
 ```
 
 ```text
-> [SYS_PROC] Architecting scalable cloud infrastructures on AWS.
+> [SYS_PROC] Expanding AWS Full Cloud proficiency (Certified Practitioner).
 > [SYS_PROC] Developing serverless pipelines with AWS Lambda.
 ```
 
