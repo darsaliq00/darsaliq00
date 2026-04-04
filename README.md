@@ -12,6 +12,8 @@
 
 ```yaml
 Name       : Mohammad Saliq
+Status     : Online
+Mode       : Building 🚀
 Role       : AI Engineer | IoT Developer | Full Stack Builder
 Tagline    : Building real-world intelligent systems
 Location   : The Edge (Software <-> Hardware)
@@ -110,7 +112,7 @@ darsaliq@github:~$ contact --connect
 ```
 
 <div align="left">
-  <a href="mailto:darsaliq00@gmail.com">
+  <a href="mailto:darsaliq001@proton.me">
     <img src="https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=minutemailer&logoColor=00ff00&labelColor=000000&color=000000" alt="Email" />
   </a>
   <a href="https://github.com/darsaliq00">
