@@ -38,9 +38,8 @@ darsaliq@github:~$ skills --list
 > GPIO        : [██████████] 100%
 > 3D Printing : [███████░░░] 70%
 
-[Cloud Architectures]
-> AWS Cloud   : [██████████] Certified Practitioner
-> Full Cloud  : [Learning Module Active]
+[Cloud & DevOps]
+> AWS (EC2, S3, Lambda) : [Learning]
 ```
 
 ```sh
@@ -85,26 +84,14 @@ darsaliq@github:~$ projects --show
 └──────────────────────────────────────────────────────────────────┘
 ```
 
-```sh
-darsaliq@github:~$ github --stats
-> Fetching telemetry data from mainframes...
-```
 
-<div align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=darsaliq00&show_icons=true&bg_color=0d1117&title_color=00ff00&icon_color=00ffff&text_color=a8b2d1&border_color=333333&hide_border=true" alt="GitHub Stats" width="48%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=darsaliq00&background=0d1117&ring=00ff00&fire=00ffff&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=00ff00&sideLabels=00ff00&dates=ffffff&hide_border=true" alt="GitHub Streak" width="48%" />
-  <br/><br/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=darsaliq00&layout=compact&bg_color=0d1117&title_color=00ff00&text_color=a8b2d1&border_color=333333&hide_border=true" alt="Top Languages" width="48%" />
-</div>
-
-<br/>
 
 ```sh
 darsaliq@github:~$ status --current
 ```
 
 ```text
-> [SYS_PROC] Expanding AWS Full Cloud proficiency (Certified Practitioner).
+> [SYS_PROC] Expanding AWS cloud proficiency (EC2, S3, Lambda).
 > [SYS_PROC] Developing serverless pipelines with AWS Lambda.
 ```
 
@@ -123,7 +110,7 @@ darsaliq@github:~$ contact --connect
 ```
 
 <div align="left">
-  <a href="mailto:your_email@example.com">
+  <a href="mailto:darsaliq00@gmail.com">
     <img src="https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=minutemailer&logoColor=00ff00&labelColor=000000&color=000000" alt="Email" />
   </a>
   <a href="https://github.com/darsaliq00">
@@ -147,9 +134,12 @@ darsaliq@github:~$ contribution --matrix
 <br/><br/>
 
 ```sh
+darsaliq@github:~$ run mindset.exe
+> Building systems > just writing code
+
 darsaliq@github:~$ logout
 > "Code, build, iterate. The physical world is just another API."
 > Connection closed.
 ```
 
-<img src="https://profile-counter.glitch.me/darsaliq00/count.svg" alt="Profile Views" />
+
