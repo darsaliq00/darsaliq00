@@ -121,17 +121,23 @@ darsaliq@github:~$ contact --connect
 <br/>
 
 ```sh
-darsaliq@github:~$ contribution --matrix
-> Extrapolating git-graph trajectory...
+darsaliq@github:~$ system --monitor
+> Initiating live telemetry diagnostics...
 ```
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/darsaliq00/darsaliq00/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/darsaliq00/darsaliq00/output/github-contribution-grid-snake.svg">
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/darsaliq00/darsaliq00/output/github-contribution-grid-snake-dark.svg" width="90%">
-</picture>
+<!-- SYSTEM_STATS_START -->
+```text
+[SYSTEM TELEMETRY] - LIVE
+> CPU Load    : [██████░░░░] 62%
+> RAM Usage   : [████████░░] 78% (12.4/16.0 GB)
+> AI Core     : [██████████] 100% [OPTIMIZED]
+> Edge Nodes  : 4 Active Syncs
+> Uptime      : 14d 06h 22m
+> Last Ping   : Awaiting automated telemetry...
+```
+<!-- SYSTEM_STATS_END -->
 
-<br/><br/>
+<br/>
 
 ```sh
 darsaliq@github:~$ run mindset.exe
