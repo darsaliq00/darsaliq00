@@ -17,6 +17,7 @@ Mode       : Building 🚀
 Role       : AI Engineer | IoT Developer | Full Stack Builder
 Tagline    : Building real-world intelligent systems
 Location   : The Edge (Software <-> Hardware)
+Portfolio  : https://darsaliq00.github.io
 ```
 
 ```sh
@@ -114,6 +115,9 @@ darsaliq@github:~$ contact --connect
 <div align="left">
   <a href="mailto:darsaliq001@proton.me">
     <img src="https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=minutemailer&logoColor=00ff00&labelColor=000000&color=000000" alt="Email" />
+  </a>
+  <a href="https://darsaliq00.github.io">
+    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=astro&logoColor=00ff00&labelColor=000000&color=000000" alt="Portfolio" />
   </a>
   <a href="https://github.com/darsaliq00">
     <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=00ff00&labelColor=000000&color=000000" alt="GitHub" />
