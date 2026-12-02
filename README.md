@@ -1,153 +1,64 @@
-```text
-> Initializing Mohammad Saliq...
-> Loading core modules............ [OK]
-> Mounting AI frameworks.......... [OK]
-> Starting physical interfaces.... [OK]
-> System ready.
-```
+<a href="https://darsaliq00.github.io">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/workshop-night.jpg">
+    <img alt="My workshop in 3D: desk with monitor, gaming PC, server rack, 3D printer and a window over Dal Lake" src="assets/workshop-day.jpg" width="100%">
+  </picture>
+</a>
 
-<p align="left">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&pause=1000&color=00FF00&width=600&lines=darsaliq@github:~%24+whoami" alt="Typing SVG" />
+<p align="center">
+  <a href="https://darsaliq00.github.io"><b>Walk through my workshop in 3D</b></a><br>
+  Click anything on the desk, fly the drone, start a 3D print, or switch the room lights from the relay board.
 </p>
 
-```yaml
-Name       : Mohammad Saliq
-Status     : Online
-Mode       : Building 🚀
-Role       : AI Engineer | IoT Developer | Full Stack Builder
-Tagline    : Building real-world intelligent systems
-Location   : The Edge (Software <-> Hardware)
-```
+## Hi, I'm Mohammad Saliq
 
-```sh
-darsaliq@github:~$ skills --list
-```
+Cloud and embedded engineer in Srinagar, Kashmir, and founder of [MS Infotech](https://themsinfotech.in).
+I build things that sit between the cloud and the physical world: Android apps that work in the field, computer vision on small boards, home automation hardware, and the AWS and network setups underneath them.
 
-```text
-[AI & Machine Learning]
-> Python      : [██████████] 100%
-> OpenCV      : [█████████░] 90%
-> dlib        : [████████░░] 80%
+**AWS Certified Solutions Architect** · **AWS Certified Cloud Practitioner** · B.Tech CSE, IUST Kashmir (2025)
 
-[Web & Backend]
-> JavaScript  : [██████████] 100%
-> HTML/CSS    : [██████████] 100%
-> Flask       : [█████████░] 90%
-> Mapbox API  : [████████░░] 80%
+[Portfolio](https://darsaliq00.github.io) · [LinkedIn](https://www.linkedin.com/in/darsaliq00/) · [MS Infotech](https://themsinfotech.in) · [Email](mailto:msaliq81@gmail.com)
 
-[Hardware & Embedded]
-> Raspberry Pi: [██████████] 100%
-> GPIO        : [██████████] 100%
-> 3D Printing : [███████░░░] 70%
+---
 
-[Cloud & DevOps]
-> AWS (EC2, S3, Lambda) : [Learning]
-```
+### Featured
 
-```sh
-darsaliq@github:~$ projects --show
-```
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://sharekro.in"><img src="assets/sharekro.jpg" alt="Sharekro home page with search and item cards"></a>
+      <h4><a href="https://sharekro.in">Sharekro</a></h4>
+      Neighbourhood rental marketplace, launching in Srinagar. Borrow things from people nearby, with map search, bookings, deposits and two-way reviews.<br>
+      <sub>Next.js · TypeScript · MongoDB · MapLibre</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/darsaliq00/open-he-config"><img src="assets/open-he-config.jpg" alt="Open HE Config performance page with per-key actuation and live key travel"></a>
+      <h4><a href="https://github.com/darsaliq00/open-he-config">Open HE Config</a></h4>
+      Free Windows configurator for Hall effect keyboards. Talks to the keyboard over USB HID: per-key actuation, rapid trigger, backups, presets and per-game profiles.<br>
+      <sub>Python · PySide6 · USB HID</sub>
+    </td>
+  </tr>
+</table>
 
-```text
-┌──────────────────────────────────────────────────────────────────┐
-│ [APP] SafeDrive                                                  │
-├──────────────────────────────────────────────────────────────────┤
-│ > Type  : Driver Drowsiness Detection System                     │
-│ > Desc  : Real-time facial landmark detection deployed heavily   │
-│           optimized on Raspberry Pi to prevent road accidents.   │
-│ > Tech  : Python, OpenCV, dlib, Raspberry Pi                     │
-└──────────────────────────────────────────────────────────────────┘
+### More I've shipped
 
-┌──────────────────────────────────────────────────────────────────┐
-│ [SYS] Smart Traffic Systems                                      │
-├──────────────────────────────────────────────────────────────────┤
-│ > Type  : Intelligent Automated Infrastructure                   │
-│ > Desc  : Dynamically tracks vehicle density via CV models to    │
-│           regulate traffic automatically via GPIO hardware.      │
-│ > Tech  : Computer Vision, Automation, GPIO                      │
-└──────────────────────────────────────────────────────────────────┘
+| Project | What it is | Built with |
+| --- | --- | --- |
+| [**Doorman**](https://github.com/darsaliq00/doorman) | Manage an OpenWrt router from your phone: approve new devices, Wi-Fi, guest Wi-Fi, game mode, a router app store, LuCI and a terminal, all over Tailscale. | Kotlin, OpenWrt, Tailscale |
+| [**JK GridWatch**](https://jkgridwatch.tech) | Live, crowd-reported power cut tracker for all 20 districts of Jammu & Kashmir, with outage maps and downtime history. | Next.js, Supabase, Leaflet |
+| [**SafeDrive++**](https://github.com/darsaliq00/SafeDrive-Context-Aware-Driver-Drowsiness-Detection-System) | Driver drowsiness detection on a Raspberry Pi, using eye and head-pose landmarks, with alerts that adapt to traffic and speed. | Python, OpenCV, Raspberry Pi |
+| [**3D portfolio**](https://darsaliq00.github.io) | The room at the top of this page: built in code, with a flyable drone, a working 3D printer and live project demos. | Astro, React Three Fiber, Three.js |
 
-┌──────────────────────────────────────────────────────────────────┐
-│ [WEB] GIS Dashboards                                             │
-├──────────────────────────────────────────────────────────────────┤
-│ > Type  : Global Routing & Spatial Visualization                 │
-│ > Desc  : High-performance geospatial dashboards streaming       │
-│           massive datasets over custom backend endpoints.        │
-│ > Tech  : Mapbox API, Flask, JavaScript                          │
-└──────────────────────────────────────────────────────────────────┘
+Also built, in private repos: **GeoAttend**, a geo-fenced, face-verified attendance app; a **smart shopping cart** that recognises products with a camera; a **Hall effect keyboard to Xbox controller** driver; and **apple tree detection from drone footage** with YOLOv8.
 
-┌──────────────────────────────────────────────────────────────────┐
-│ [HW]  Automated 3D Printing & Hardware                           │
-├──────────────────────────────────────────────────────────────────┤
-│ > Type  : Custom Edge Hardware                                   │
-│ > Desc  : Precision CAD engineering to build custom IoT sensor   │
-│           enclosures and rapid-prototyping workflows.            │
-│ > Tech  : Hardware, Embedded Systems, CAD                        │
-└──────────────────────────────────────────────────────────────────┘
-```
+### What I work with
 
+**Cloud:** AWS (EC2, S3, IAM, VPC, security groups, load balancing), Cloudflare Workers, D1, KV<br>
+**Networking:** TCP/IP, DNS, DHCP, NAT, subnets, firewall rules, OpenWrt<br>
+**Software:** Python, TypeScript, Kotlin, React, Next.js, Node.js, MongoDB, SQLite, REST APIs<br>
+**Vision and AI:** OpenCV, YOLOv5 / v8, face recognition, dataset annotation<br>
+**Hardware:** Raspberry Pi, embedded Linux, relays and home automation, RFID, USB HID, 3D printing
 
+---
 
-```sh
-darsaliq@github:~$ status --current
-```
-
-```text
-> [SYS_PROC] Expanding AWS cloud proficiency (EC2, S3, Lambda).
-> [SYS_PROC] Developing serverless pipelines with AWS Lambda.
-```
-
-```sh
-darsaliq@github:~$ status --future
-```
-
-```text
-> [TARGET_LOCKED] Master Edge ML deployments for offline robotics.
-> [TARGET_LOCKED] Integrate LLM reasoning into bare-metal systems.
-> [TARGET_LOCKED] Scale cloud-native microservices infrastructure.
-```
-
-```sh
-darsaliq@github:~$ contact --connect
-```
-
-<div align="left">
-  <a href="mailto:darsaliq001@proton.me">
-    <img src="https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=minutemailer&logoColor=00ff00&labelColor=000000&color=000000" alt="Email" />
-  </a>
-  <a href="https://github.com/darsaliq00">
-    <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=00ff00&labelColor=000000&color=000000" alt="GitHub" />
-  </a>
-</div>
-
-<br/>
-
-```sh
-darsaliq@github:~$ system --monitor
-> Initiating live telemetry diagnostics...
-```
-
-<!-- SYSTEM_STATS_START -->
-```text
-[SYSTEM TELEMETRY] - LIVE
-> CPU Load    : [██████░░░░] 62%
-> RAM Usage   : [████████░░] 78% (12.4/16.0 GB)
-> AI Core     : [██████████] 100% [OPTIMIZED]
-> Edge Nodes  : 4 Active Syncs
-> Uptime      : 14d 06h 22m
-> Last Ping   : Awaiting automated telemetry...
-```
-<!-- SYSTEM_STATS_END -->
-
-<br/>
-
-```sh
-darsaliq@github:~$ run mindset.exe
-> Building systems > just writing code
-
-darsaliq@github:~$ logout
-> "Code, build, iterate. The physical world is just another API."
-> Connection closed.
-```
-
-
+The quickest way to reach me is [email](mailto:msaliq81@gmail.com) or [LinkedIn](https://www.linkedin.com/in/darsaliq00/).
