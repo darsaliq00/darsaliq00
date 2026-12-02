@@ -50,6 +50,22 @@ I build things that sit between the cloud and the physical world: Android apps t
 <sub>Click a project to open it.</sub>
 
 <details>
+<summary><b>Open HE Config</b> · free configurator for Hall effect keyboards · <i>Python, PySide6, USB HID</i></summary>
+<br>
+
+A fast native Windows app that talks to RK keyboards (Hall effect and regular) over USB, matches the official driver, then adds what the maker's web tool is missing:
+
+- Per-key actuation, rapid trigger, dead zones, calibration and a live key travel gauge
+- Advanced keys: DKS, multi-point, mod-tap, toggle, SOCD (snap tap) and macros
+- Full backups, one-click presets and automatic config switching per game
+- Sensor health check, live press graph and key usage heatmap
+
+Every change is read back from the keyboard to confirm it. GPL-3.0, portable .exe or installer.
+
+[Download the latest release](https://github.com/darsaliq00/open-he-config/releases/latest) · [Repository](https://github.com/darsaliq00/open-he-config)
+</details>
+
+<details>
 <summary><b>Doorman</b> · manage an OpenWrt router from your phone · <i>Kotlin, OpenWrt, Tailscale</i></summary>
 <br>
 
